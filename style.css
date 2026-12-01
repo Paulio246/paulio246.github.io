@@ -1,0 +1,154 @@
+
+body {
+    font-family: "Helvetica", sans-serif;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+
+h1 {
+    font-size:1em;
+    font-style: normal;
+    margin: 0;
+}
+
+p {
+    font-size:1em;
+    line-height:1.2em;
+    padding:0px;
+    margin:0;
+}
+
+@media (max-width: 1000px) {
+    h1, p { font-size: 1.2  em; }
+}
+
+div {
+  width: auto%;
+  max-width:800px;
+  margin: 0;
+}
+
+header {
+  text-align: left;
+}
+
+.nav1 {
+  margin:0px;
+  padding:0px;
+  width:100%;
+  height:2.4em;
+}
+
+.nav1 ul {
+  list-style-type: none;
+  margin: 0;
+  padding:0;
+  overflow: hidden;
+}
+
+
+.nav1 li {
+  float: left;
+  margin:0px;
+  padding-right:20px;
+  text-align: left;
+}
+
+.flex-container {
+ 
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  -ms-box-orient: horizontal;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -moz-flex;
+  display: -webkit-flex;
+  display: flex;
+}
+
+
+.wrap    { 
+  -webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+}  
+
+.flex-item {
+  position:relative;
+  background: tomato;
+  padding: 0px;
+  width: 200px;
+  height: 200px;
+  margin-right: 10px;
+  margin-left: 0px;
+  margin-top: 0px;
+  margin-bottom:10px;
+}
+
+.flex-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #e100ff;
+}
+
+.text1 {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+}
+
+.flex-item:hover .overlay {
+  opacity: 1;
+}
+
+
+.prj-container {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  -ms-box-orient: horizontal;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -moz-flex;
+  display: -webkit-flex;
+  display: flex;
+}
+
+.prj-item {
+  position:relative;
+  padding: 0px;
+  width: 500px;
+  height: auto;
+  margin-right: 10px;
+  margin-left: 0px;
+  margin-top: 0px;
+  margin-bottom:10px;
+}
+
+.prj-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
